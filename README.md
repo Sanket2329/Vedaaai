@@ -6,7 +6,7 @@ This repository contains the full implementation for the VedaAI hiring assignmen
 [Insert your deployed URL here (e.g., https://vedaai-assessment.vercel.app)]
 
 ## GitHub Repository
-[Insert your GitHub Repo URL here]
+[https://github.com/Sanket2329/Vedaaai]
 
 ---
 
