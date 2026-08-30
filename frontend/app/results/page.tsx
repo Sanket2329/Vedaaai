@@ -1,12 +1,20 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { QuestionList } from "@/components/questions/QuestionList";
 import { AnswerViewer } from "@/components/answer-viewer/AnswerViewer";
 import { cn } from "@/lib/utils";
 
 export default function ResultsPage() {
+  return (
+    <Suspense fallback={<div className="flex h-[calc(100vh-64px)] items-center justify-center bg-[#F2F2F2] text-gray-500 w-full">Loading results...</div>}>
+      <ResultsContent />
+    </Suspense>
+  );
+}
+
+function ResultsContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const assessmentId = searchParams?.get("id");

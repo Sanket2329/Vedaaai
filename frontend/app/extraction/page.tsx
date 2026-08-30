@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Sparkles } from "lucide-react";
 
@@ -20,6 +20,14 @@ interface StatusResponse {
 }
 
 export default function ExtractionPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-[#F2F2F2] flex items-center justify-center">Loading...</div>}>
+      <ExtractionContent />
+    </Suspense>
+  );
+}
+
+function ExtractionContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const assessmentId = searchParams?.get("id");
