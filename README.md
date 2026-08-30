@@ -3,7 +3,7 @@
 This repository contains the full implementation for the VedaAI hiring assignment. The application allows a teacher to upload a question paper and a student's handwritten answer sheet, automatically extracts the questions and answers, and maps them together using AI.
 
 ## Live URL
-[vedaaai-mu.vercel.app]
+[https://vedaaai-mu.vercel.app/]
 
 ## GitHub Repository
 [https://github.com/Sanket2329/Vedaaai]
