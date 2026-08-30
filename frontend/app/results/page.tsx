@@ -6,6 +6,8 @@ import { QuestionList } from "@/components/questions/QuestionList";
 import { AnswerViewer } from "@/components/answer-viewer/AnswerViewer";
 import { cn } from "@/lib/utils";
 
+export const dynamic = "force-dynamic";
+
 export default function ResultsPage() {
   return (
     <Suspense fallback={<div className="flex h-[calc(100vh-64px)] items-center justify-center bg-[#F2F2F2] text-gray-500 w-full">Loading results...</div>}>

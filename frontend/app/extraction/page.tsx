@@ -4,6 +4,8 @@ import React, { useEffect, useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Sparkles } from "lucide-react";
 
+export const dynamic = "force-dynamic";
+
 type ProcessStatus = 
   | "uploading" 
   | "extracting_questions" 
